@@ -1,4 +1,4 @@
-# yudt
+# Firebase
 
 このリポジトリは、Geolonia の [player-addon スタイル](https://geoloniamaps.github.io/player-addon)をカスタマイズし公開するためのテンプレートリポジトリです。
 
