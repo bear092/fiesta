@@ -14,6 +14,9 @@ filter:
   - - has
     - name
   - - '!='
+    - class
+    - bus
+  - - '!='
     - disputed
     - japan_northern_territories
 layout:
